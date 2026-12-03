@@ -54,11 +54,6 @@ export const SOURCES = {
     label: 'תדיראן: BTU מול כוח סוס במזגנים',
     note: 'טבלת כוח סוס מול BTU/h, היחס המקובל של 9,000 BTU לכוח סוס, אינוורטר ותקני היעילות SEER ו-SCOP',
   },
-  pro: {
-    href: 'https://www.pro.co.il/hvac-installation/guide/how-much-horsepower-air-conditioner',
-    label: 'המקצוענים: איך יודעים כמה כוח סוס מזגן צריך',
-    note: '1 כ"ס שווה כ-9,000 BTU, 650 BTU למ"ר, תוספת של כ-500 BTU לכל אדם ושיקולי לחות במישור החוף',
-  },
   tornado: {
     href: 'https://www.tornado-top.co.il/ac_calculator',
     label: 'טורנדו: מחשבון התאמת מזגן',
