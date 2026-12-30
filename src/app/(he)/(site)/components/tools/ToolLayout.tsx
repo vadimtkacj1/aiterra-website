@@ -18,7 +18,6 @@ import {
   TOOLS_HUB_PATH,
   categoryOfTool,
   embeddableTool,
-  isFunTool,
   otherTools,
   toolReviewNotice,
   toolReviewed,
@@ -248,15 +247,6 @@ export default function ToolLayout({
         <ToolShareBar path={path} title={title} />
         <p className={styles.trustLine}>
           הכלי נבנה ומתוחזק בידי AITERRA, סוכנות דיגיטל ישראלית. {reviewNotice ? `${reviewNotice} ` : null}
-          {isFunTool(path) ? (
-            <>
-              רוצים משחק או כלי כזה באתר של העסק שלכם?{' '}
-              <Link href="/services/development" prefetch={false}>
-                אנחנו בונים אותם
-              </Link>
-              {' · '}
-            </>
-          ) : null}
           <Link href="/about" prefetch={false}>
             מי אנחנו
           </Link>
@@ -283,9 +273,9 @@ export default function ToolLayout({
         {related.length ? (
           <section className={styles.related} aria-labelledby="related-tools-heading">
             <div className={styles.sectionHead}>
-              <Eyebrow label={isFunTool(path) ? 'עוד כיף' : 'עוד כלים'} dot="rtl" />
+              <Eyebrow label="עוד כלים" dot="rtl" />
               <h2 id="related-tools-heading" className={styles.sectionTitle}>
-                {isFunTool(path) ? 'עוד משהו לעשות' : 'כלים חינמיים נוספים'}
+                כלים חינמיים נוספים
               </h2>
             </div>
             <ul className={`${indexStyles.list} ${styles.relatedList}`}>

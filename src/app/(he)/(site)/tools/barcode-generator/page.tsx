@@ -155,7 +155,7 @@ const comparison: { name: string; encodes: string; use: ReactNode }[] = [
     encodes: 'קישור או טקסט ארוך',
     use: (
       <>
-        שלט, תפריט, וואטסאפ או ביקורת בגוגל, ב<Link href="/tools/qr-code-generator">מחולל קוד QR</Link> שלנו.
+        שלט, תפריט, וואטסאפ או ביקורת בגוגל.
       </>
     ),
   },

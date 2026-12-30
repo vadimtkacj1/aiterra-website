@@ -5,14 +5,7 @@ import { getAllPortfolioProjects } from '@/lib/portfolio-server'
 import { getV2Content } from '@/lib/v2-content-server'
 import { SITE_URL } from '@/lib/seo'
 import { TOOLS_HUB_PATH, toolCategories, toolReviewed, tools, topicPath } from '@/lib/tools'
-import { timeInPages, timeInPath } from '@/lib/time-in-cities'
-import { ISRAEL_TIME_PATH } from '@/lib/time-in-copy'
-import { pairPages, pairPath } from '@/lib/unit-converter'
 import { currencyPages, currencyPath } from '@/lib/currency-pages'
-import { namePagePath, namePages } from '@/lib/name-pages'
-import { RHYME_PAGE_WORDS, rhymePagePath } from '@/lib/rhyme-pages'
-import { holidayPath, holidays } from '@/lib/holiday-dates'
-import { dialingCountryPages, dialingCountryPath } from '@/lib/dialing-country-pages'
 import { CARS_HUB_PATH, CAR_DATA_DATE, carPagePath, carPages } from '@/lib/car-models'
 import { EN_TOOLS_HUB_PATH, EN_TOOL_SLUGS, enToolPath } from '@/lib/tools-en'
 import { EN_SERVICE_SLUGS } from '@/lib/content-en'
@@ -73,44 +66,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }))
 
-  const timeInEntries: MetadataRoute.Sitemap = [
-    ...timeInPages.map((page) => timeInPath(page.slug)),
-    ISRAEL_TIME_PATH,
-  ].map((path) => ({
-    url: `${SITE_URL}${path}`,
-    lastModified: new Date('2026-11-26'),
-    changeFrequency: 'monthly' as const,
-    priority: 0.6,
-  }))
-
-  const nameEntries: MetadataRoute.Sitemap = namePages.map((page) => ({
-    url: `${SITE_URL}${namePagePath(page.slug)}`,
-    lastModified: new Date('2026-11-04'),
-    changeFrequency: 'monthly' as const,
-    priority: 0.6,
-  }))
-
-  const rhymeEntries: MetadataRoute.Sitemap = RHYME_PAGE_WORDS.map((word) => ({
-    url: `${SITE_URL}${rhymePagePath(word)}`,
-    lastModified: new Date('2026-11-04'),
-    changeFrequency: 'monthly' as const,
-    priority: 0.6,
-  }))
-
-  const holidayEntries: MetadataRoute.Sitemap = holidays.map((holiday) => ({
-    url: `${SITE_URL}${holidayPath(holiday.slug)}`,
-    lastModified: new Date('2026-11-10'),
-    changeFrequency: 'weekly' as const,
-    priority: 0.7,
-  }))
-
-  const dialingEntries: MetadataRoute.Sitemap = dialingCountryPages.map((page) => ({
-    url: `${SITE_URL}${dialingCountryPath(page.slug)}`,
-    lastModified: new Date('2026-11-10'),
-    changeFrequency: 'monthly' as const,
-    priority: 0.6,
-  }))
-
   const carEntries: MetadataRoute.Sitemap = [CARS_HUB_PATH, ...carPages.map((page) => carPagePath(page.slug))].map(
     (path) => ({
       url: `${SITE_URL}${path}`,
@@ -132,13 +87,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date('2026-10-28'),
     changeFrequency: 'daily' as const,
     priority: 0.6,
-  }))
-
-  const convertEntries: MetadataRoute.Sitemap = pairPages.map((page) => ({
-    url: `${SITE_URL}${pairPath(page.slug)}`,
-    lastModified: new Date('2026-10-28'),
-    changeFrequency: 'yearly' as const,
-    priority: 0.5,
   }))
 
   const landingEntries: MetadataRoute.Sitemap = [
@@ -231,14 +179,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [
     ...commercialEntries,
     ...toolEntries,
-    ...timeInEntries,
-    ...nameEntries,
-    ...rhymeEntries,
-    ...holidayEntries,
-    ...dialingEntries,
     ...carEntries,
     ...topicEntries,
-    ...convertEntries,
     ...currencyEntries,
     ...landingEntries,
     ...legalEntries,

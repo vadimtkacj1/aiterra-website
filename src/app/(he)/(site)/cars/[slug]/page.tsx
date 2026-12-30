@@ -55,7 +55,6 @@ export const generateStaticParams = () => carPages.map(({ slug }) => ({ slug }))
 
 type Params = { params: Promise<{ slug: string }> }
 
-const LOOKUP_PATH = '/tools/vehicle-lookup'
 
 export async function generateMetadata({ params }: Params) {
   const page = carPageBySlug((await params).slug)
@@ -356,19 +355,6 @@ export default async function CarModelPage({ params }: Params) {
             <strong>בקצרה:</strong> {summaryOf(page)}
           </p>
 
-          <h2>בדקו את הרכב הספציפי</h2>
-          <p>
-            הנתונים כאן מתארים את כל {formatNumber(page.activeCars)} {attach('ה', short)} הפעילות. לפני שקונים רכב מסוים, הכניסו את
-            מספר הרישוי שלו ותראו את הקילומטראז׳ שנרשם בטסט, אם היה בליסינג או בהשכרה, ריקולים פתוחים, תוקף הטסט ומספר
-            רישומי הבעלות.
-          </p>
-          <div className={`${layout.cta} ${styles.ctaBlock}`}>
-            <p>בדיקה לפי מספר רישוי, בחינם וישירות ממאגרי משרד התחבורה.</p>
-            <Link href={LOOKUP_PATH} className={layout.ctaLink}>
-              בדיקת רכב לפי מספר רישוי
-            </Link>
-          </div>
-
           <h2>{short} במספרים</h2>
           <ul className={styles.keyFacts}>
             {keyFacts(page).map((fact) => (
@@ -462,7 +448,7 @@ export default async function CarModelPage({ params }: Params) {
           {page.recalls.cars ? (
             <p>
               הריקול פתוח אצל {formatShare(page.recalls.share)} בלבד {attach('מה', short)}, כי הוא נרשם לכל רכב בנפרד ונסגר
-              אחרי התיקון אצל היבואן. בדקו את מספר הרישוי של הרכב שמוצע לכם כדי לדעת אם הוא ביניהם.
+              אחרי התיקון אצל היבואן.
             </p>
           ) : null}
 

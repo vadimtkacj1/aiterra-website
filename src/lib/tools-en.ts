@@ -73,60 +73,6 @@ export const enTools: EnToolEntry[] = [
     icon: 'calendarRange',
   },
   {
-    slug: 'hebrew-calendar-2027',
-    title: 'Jewish holidays 2026–2027 (5787)',
-    description:
-      'Every holiday of the Hebrew year 5787 with the Gregorian date, weekday, Hebrew date and whether it is a day off in Israel.',
-    category: 'dates',
-    icon: 'calendar',
-    reviewed: '2026-11-26',
-  },
-  {
-    slug: 'idf-ranks-chart',
-    title: 'IDF ranks in order',
-    description:
-      'All 18 general IDF ranks from Turai to Rav Aluf, with the Hebrew name, abbreviation, English equivalent and NATO code.',
-    category: 'home',
-    icon: 'search',
-    reviewed: '2026-10-23',
-  },
-  {
-    slug: 'hebrew-name-to-english',
-    title: 'Hebrew name to English',
-    description:
-      '380 Hebrew first names and surnames with their common English spellings, transliteration for other names and passport-style capitals.',
-    category: 'home',
-    icon: 'type',
-    reviewed: '2026-10-23',
-  },
-  {
-    slug: 'gematria-calculator',
-    title: 'Gematria calculator',
-    description:
-      'The value of a Hebrew word, name or phrase in standard gematria, mispar gadol, katan and ordinal, Atbash and Albam, letter by letter.',
-    category: 'home',
-    icon: 'calculator',
-    reviewed: '2026-10-23',
-  },
-  {
-    slug: 'time-difference-israel',
-    title: 'Time difference with Israel',
-    description:
-      'What time it is now in Israel and 62 cities, the gap in winter and summer with daylight saving time, and a meeting planner.',
-    category: 'home',
-    icon: 'clock',
-    reviewed: '2026-10-23',
-  },
-  {
-    slug: 'flight-time-from-israel',
-    title: 'Flight time from Israel',
-    description:
-      'Estimated flight times from Ben Gurion to 70 destinations, direct or with a stop, with distance, time difference and a flight time estimate by distance.',
-    category: 'home',
-    icon: 'calendarRange',
-    reviewed: '2026-10-23',
-  },
-  {
     slug: 'maternity-leave-calculator',
     title: 'Israel maternity leave calculator',
     description:
@@ -219,33 +165,6 @@ export const enTools: EnToolEntry[] = [
     category: 'money',
     icon: 'receipt',
     reviewed: '2026-11-01',
-  },
-  {
-    slug: 'broker-license-check',
-    title: 'Israeli real estate agent licence check',
-    description:
-      'Check whether an Israeli real estate agent is in the Ministry of Justice list of licensed brokers, by licence number or Hebrew name.',
-    category: 'home',
-    icon: 'search',
-    reviewed: '2026-11-26',
-  },
-  {
-    slug: 'vehicle-lookup',
-    title: 'Israel car check by number plate',
-    description:
-      'Check an Israeli vehicle by licence plate number: make, model, year, annual test expiry, mileage, leasing history, open recalls and licence fee.',
-    category: 'home',
-    icon: 'search',
-    reviewed: '2026-11-26',
-  },
-  {
-    slug: 'disabled-parking-tag-check',
-    title: 'Israel disabled parking permit check',
-    description:
-      'Check whether an Israeli vehicle number is in the Ministry of Transport database of disabled parking permits, with the permit issue date.',
-    category: 'home',
-    icon: 'search',
-    reviewed: '2026-11-26',
   },
 ]
 

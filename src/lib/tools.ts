@@ -1,6 +1,3 @@
-import { nutrientPath, nutrients } from './nutrient-list'
-import { idfRankPath, idfRanks } from './idf-ranks'
-
 export type ToolIconName =
   | 'accessibility'
   | 'calculator'
@@ -24,7 +21,7 @@ export type ToolIconName =
   | 'type'
   | 'wrench'
 
-export type ToolCategory = 'marketing' | 'ai' | 'money' | 'work' | 'dates' | 'health' | 'home'
+export type ToolCategory = 'marketing' | 'ai' | 'money' | 'work' | 'dates'
 
 export type ToolEntry = {
   path: string
@@ -55,14 +52,14 @@ export const toolCategories: ToolCategoryInfo[] = [
     id: 'marketing',
     label: 'שיווק ועיצוב',
     title: 'שיווק ועיצוב',
-    description: 'קודי QR, קישורים לוואטסאפ, חתימות, תמונות ופונטים לעסק ולאתר.',
+    description: 'קישורים לוואטסאפ, חתימות, תמונות ופונטים לעסק ולאתר.',
     heading: 'כלים חינמיים לשיווק ועיצוב לעסק',
     intro: [
-      'כאן נמצאים הכלים שעסק קטן צריך כדי להופיע נכון מול לקוחות: קוד QR לתפריט או לכרטיס ביקור, קישור ישיר לוואטסאפ, קישור לביקורת בגוגל, חתימת מייל, הקטנת תמונות ומידות לרשתות החברתיות.',
-      'כל כלי עובד בדפדפן, בלי הרשמה, והתוצאה מוכנה להורדה או להעתקה. הכלים משלימים זה את זה: קישור הוואטסאפ נכנס לקוד ה-QR, והחתימה מקשרת לביקורות בגוגל.',
+      'כאן נמצאים הכלים שעסק קטן צריך כדי להופיע נכון מול לקוחות: קישור ישיר לוואטסאפ, קישור לביקורת בגוגל, חתימת מייל, הקטנת תמונות ומידות לרשתות החברתיות.',
+      'כל כלי עובד בדפדפן, בלי הרשמה, והתוצאה מוכנה להורדה או להעתקה.',
     ],
     metaDescription:
-      'הכלים שעסק קטן צריך כדי להופיע נכון מול לקוחות: קוד QR לתפריט, קישור ישיר לוואטסאפ, קישור לביקורת בגוגל, חתימת מייל, הקטנת תמונות ומידות לרשתות החברתיות.',
+      'הכלים שעסק קטן צריך כדי להופיע נכון מול לקוחות: קישור ישיר לוואטסאפ, קישור לביקורת בגוגל, חתימת מייל, הקטנת תמונות ומידות לרשתות החברתיות.',
     service: {
       label: 'שיווק ופרסום ממומן',
       text: 'קמפיינים בגוגל ובמטא, קריאייטיב ודפי נחיתה שנמדדים בעלות לליד.',
@@ -126,12 +123,10 @@ export const toolCategories: ToolCategoryInfo[] = [
     description: 'תאריך עברי, ימי עבודה ושעות: חישובי זמן בלוח העברי והלועזי.',
     heading: 'מחשבוני תאריכים וזמנים',
     intro: [
-      'המרת תאריך עברי ולועזי, ימים בין תאריכים, ימי עבודה בלי חגים ושבתות, הפרשי שעות מול העולם ולוח שנה עברי.',
-      'הכלים מחשבים לפי לוח השנה העברי ולפי שעון ישראל, כולל המעברים לשעון קיץ וחורף.',
+      'המרת תאריך עברי ולועזי, ימים בין תאריכים, ימי עבודה בלי חגים ושבתות וגיל פרישה.',
       'שנה עברית רגילה קצרה בכ-11 ימים משנה לועזית, ולכן בכל מחזור של 19 שנים יש 7 שנים מעוברות עם חודש אדר נוסף. התאריך העברי זז בלוח הלועזי בטווח של כחודש, ומי שנולד אחרי השקיעה שייך כבר לתאריך העברי של היום הבא.',
       'בשבוע עבודה של ראשון עד חמישי, חג שחל בשבת לא גורע יום עבודה, ומספר הימים בשנה תלוי גם בשאלה אם סופרים ערבי חג וחול המועד. בתנאי תשלום של שוטף + 30 סופרים 30 ימים מסוף החודש שבו הוגשה החשבונית, ולא מיום החשבונית.',
       'גיל הפרישה לגברים הוא 67, ולנשים הוא עולה בהדרגה מ-62 ל-65 לפי שנת הלידה. ילידות ינואר 1970 ואילך פורשות בגיל 65.',
-      'שעון ישראל הוא UTC+2 בחורף ו-UTC+3 בקיץ. ההפרש מול ערים בעולם משתנה במהלך השנה, כי לא כל המדינות עוברות לשעון קיץ באותם מועדים: מול ניו יורק, למשל, הוא 7 שעות ברוב השנה ו-6 שעות בכמה שבועות.',
     ],
     service: {
       label: 'פיתוח תוכנה לעסקים',
@@ -139,48 +134,9 @@ export const toolCategories: ToolCategoryInfo[] = [
       href: '/services/development',
     },
   },
-  {
-    id: 'health',
-    label: 'בריאות ותזונה',
-    title: 'בריאות ותזונה',
-    description: 'קלוריות, חלבון, מים, BMI, דופק וטבלאות ערכים תזונתיים של מזונות.',
-    heading: 'מחשבוני בריאות וטבלאות תזונה',
-    intro: [
-      'מחשבונים למשקל, לקלוריות, לחלבון, לשתייה ולדופק, לצד טבלאות ערכים תזונתיים לפי מאגר התזונה הלאומי של משרד הבריאות.',
-      'התוצאות הן הערכה כללית ולא ייעוץ רפואי. במצב רפואי, בהיריון או לפני שינוי משמעותי בתזונה פנו לרופא או לדיאטן.',
-    ],
-    service: {
-      label: 'פיתוח תוכנה לעסקים',
-      text: 'אתרים, מחשבונים ומערכות תורים לקליניקות, לדיאטניות ולמכוני כושר.',
-      href: '/services/development',
-    },
-  },
-  {
-    id: 'home',
-    label: 'בית, משפחה ופנאי',
-    title: 'בית, משפחה ופנאי',
-    description: 'מטבח, אירועים, נסיעות, לימודים ומשחקים: כלים קטנים לחיי היום-יום.',
-    heading: 'כלים ומחשבונים לבית ולמשפחה',
-    intro: [
-      'כלים קטנים לחיי היום-יום: המרת יחידות ומידות, מתכונים ואפייה, אירועים וברכות, טבלאות מידות, נסיעות, לימודים, בדיקות רכב ומשחקים להדפסה.',
-      'כל כלי עונה על שאלה אחת מהר, בעברית ובלי הרשמה.',
-    ],
-    service: {
-      label: 'פיתוח תוכנה לעסקים',
-      text: 'כלים ומחשבונים כאלה לאתר שלכם, שמביאים תנועה ולקוחות.',
-      href: '/services/development',
-    },
-  },
 ]
 
 export const tools: ToolEntry[] = [
-  {
-    path: '/tools/qr-code-generator',
-    title: 'יצירת קוד QR',
-    description: 'קוד QR לקישור, לוואטסאפ, לביקורת בגוגל, ל-Wi-Fi או לכרטיס ביקור, עם לוגו, ב-PNG או SVG.',
-    category: 'marketing',
-    icon: 'qr',
-  },
   {
     path: '/tools/barcode-generator',
     title: 'יצירת ברקוד למוצר',
@@ -227,14 +183,6 @@ export const tools: ToolEntry[] = [
     category: 'marketing',
     icon: 'file',
     reviewed: '2026-10-23',
-  },
-  {
-    path: '/tools/keyboard-language-fix',
-    title: 'כתבתי באנגלית במקום בעברית',
-    description: 'הקלדתם בשפה הלא נכונה? מדביקים את הטקסט ומקבלים אותו מתוקן לעברית או לאנגלית לפי המקלדת.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'type',
   },
   {
     path: '/tools/image-to-text',
@@ -497,7 +445,7 @@ export const tools: ToolEntry[] = [
     path: '/tools/days-between-dates',
     title: 'מחשבון ימים בין תאריכים',
     description: 'כמה ימים, שבועות וחודשים יש בין תאריכים, הוספת ימים לתאריך וספירה לאחור לחגים, עם קישור לשיתוף.',
-    category: 'home',
+    category: 'dates',
     reviewed: '2026-10-23',
     icon: 'calendarRange',
   },
@@ -505,7 +453,7 @@ export const tools: ToolEntry[] = [
     path: '/tools/cpi-indexation-calculator',
     title: 'מחשבון הצמדה למדד',
     description: 'שכר דירה או כל סכום צמוד למדד המחירים לצרכן, לפי מדד ידוע או מדד בגין, עם רצפה והודעה מוכנה למשכיר.',
-    category: 'home',
+    category: 'money',
     reviewed: '2026-10-23',
     icon: 'percent',
   },
@@ -526,50 +474,10 @@ export const tools: ToolEntry[] = [
     icon: 'shield',
   },
   {
-    path: '/tools/bingo-card-generator',
-    title: 'מחולל כרטיסי בינגו להדפסה',
-    description: 'כרטיסי בינגו שונים זה מזה עם מספרים או מילים בעברית, להדפסה ב-A4, עם דף כרוז והגרלה.',
-    category: 'home',
-    reviewed: '2026-10-28',
-    icon: 'qr',
-  },
-  {
-    path: '/tools/printable-sudoku',
-    title: 'סודוקו להדפסה',
-    description: 'לוחות סודוקו חדשים בכל לחיצה: קל, בינוני או קשה, 9 על 9 או סודוקו לילדים, 1 עד 6 לוחות בדף A4, עם דף פתרונות.',
-    category: 'home',
-    reviewed: '2026-11-26',
-    icon: 'qr',
-  },
-  {
-    path: '/tools/multiplication-table',
-    title: 'לוח הכפל להדפסה',
-    description: 'לוח הכפל בדף A4 אחד: מלא, ריק למילוי או חצי ריק לתרגול, צבעוני או בשחור לבן, עד 100, עד 144 או עד 400.',
-    category: 'home',
-    reviewed: '2026-11-26',
-    icon: 'calculator',
-  },
-  {
-    path: '/tools/math-worksheet-generator',
-    title: 'מחולל דפי עבודה בחשבון להדפסה',
-    description: 'דפי עבודה בחשבון עם דף תשובות: חיבור, חיסור, כפל וחילוק עד 10, 20, 100 או 1000, בשורה, במאונך או עם מספר חסר.',
-    category: 'home',
-    reviewed: '2026-11-26',
-    icon: 'calculator',
-  },
-  {
     path: '/tools/maaser-calculator',
     title: 'מחשבון מעשר כספים',
     description: 'מחשבים מעשר או חומש מהמשכורת, מעסק וממתנות, מנכים הוצאות עבודה ורושמים ביומן כמה נתתם וכמה נותר.',
     category: 'money',
-    reviewed: '2026-10-28',
-    icon: 'calculator',
-  },
-  {
-    path: '/tools/area-volume-calculator',
-    title: 'מחשבון שטח ונפח עם דרך פתרון',
-    description: 'שטח ונפח ל-15 צורות עם נוסחה, הצבה ופתרון שלב אחר שלב, המרה למ״ר, קוב וליטרים ושטח חדר.',
-    category: 'home',
     reviewed: '2026-10-28',
     icon: 'calculator',
   },
@@ -580,22 +488,6 @@ export const tools: ToolEntry[] = [
     category: 'marketing',
     reviewed: '2026-10-28',
     icon: 'type',
-  },
-  {
-    path: '/tools/ac-size-calculator',
-    title: 'מחשבון מזגן לפי גודל חדר',
-    description: 'כמה BTU וכמה כוח סוס מזגן צריך לחדר, לפי שטח, תקרה, שמש, קומה, אנשים ואזור בארץ.',
-    category: 'home',
-    reviewed: '2026-11-26',
-    icon: 'calculator',
-  },
-  {
-    path: '/tools/bbq-meat-calculator',
-    title: 'מחשבון בשר לעל האש',
-    description: 'כמה בשר לקנות למנגל לפי מספר מבוגרים וילדים: ק״ג לכל סוג בשר, תוספת לעצם, פחמים, פיתות, סלטים ושתייה, ורשימת קניות להעתקה.',
-    category: 'home',
-    reviewed: '2026-10-28',
-    icon: 'calculator',
   },
   {
     path: '/tools/net-salary-calculator',
@@ -665,7 +557,7 @@ export const tools: ToolEntry[] = [
     path: '/tools/suspicious-link-checker',
     title: 'בדיקת קישור חשוד',
     description: 'הדביקו קישור או הודעת SMS וגלו אם הקישור מתחזה לרשות המסים, לדואר ישראל או לבנק: סביר, חשוד או מסוכן, עם הסבר.',
-    category: 'home',
+    category: 'marketing',
     reviewed: '2026-10-28',
     icon: 'shield',
   },
@@ -782,14 +674,6 @@ export const tools: ToolEntry[] = [
     icon: 'landmark',
   },
   {
-    path: '/tools/child-allowance-calculator-2026',
-    title: 'מחשבון קצבת ילדים 2026',
-    description: 'קצבת ילדים 2026 לפי הביטוח הלאומי: 173 ₪ לילד הראשון, 219 ₪ לשני עד הרביעי, תוספת 113 ₪ ו-58 ₪ לחיסכון לכל ילד.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'calculator',
-  },
-  {
     path: '/tools/exempt-dealer-threshold',
     title: 'תקרת עוסק פטור 2026',
     description: 'תקרת עוסק פטור 2026 היא 122,833 ₪: כמה נשאר עד התקרה, באיזה חודש תעברו אותה ומה קורה כשעוברים לעוסק מורשה.',
@@ -801,41 +685,9 @@ export const tools: ToolEntry[] = [
     path: '/tools/rental-income-tax-calculator',
     title: 'מחשבון מס על שכר דירה',
     description: 'מס על שכר דירה 2026: פטור עד 5,654 ₪ בחודש, הפחתה שקל מול שקל, מסלול 10% ומסלול רגיל, השוואה בין שלושת המסלולים.',
-    category: 'home',
+    category: 'money',
     reviewed: '2026-10-23',
     icon: 'landmark',
-  },
-  {
-    path: '/tools/holidays',
-    title: 'מתי החגים? כל חגי ישראל',
-    description: 'מתי כל חג בישראל: תאריך, יום בשבוע, תאריך עברי, כמה ימים נשארו ואם זה יום שבתון, עם דף לכל חג ותאריכים לשנים הבאות.',
-    category: 'home',
-    reviewed: '2026-11-04',
-    icon: 'calendar',
-  },
-  {
-    path: '/tools/hebrew-calendar-2027',
-    title: 'לוח שנה עברי-לועזי 2026–2027',
-    description: 'לוח שנה עברי-לועזי לתשפ״ז, 2026 ו-2027 עם חגים, צומות וראשי חודשים, הדפסה ב-A4 וייצוא החגים ליומן.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'calendar',
-  },
-  {
-    path: '/tools/gematria-calculator',
-    title: 'מחשבון גימטריה',
-    description: 'ערך של מילה, שם או משפט בגימטריה: מספר הכרחי, גדול, קטן וסידורי, אתב״ש ואלב״ם, עם פירוט לכל אות.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'calculator',
-  },
-  {
-    path: '/tools/word-search-maker',
-    title: 'מחולל תפזורת בעברית',
-    description: 'תפזורת בעברית מרשימת מילים, עם אותיות סופיות, כיוונים ורמות קושי, להדפסה ב-A4 עם דף פתרון.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'search',
   },
   {
     path: '/tools/ai-tools-hebrew',
@@ -854,300 +706,12 @@ export const tools: ToolEntry[] = [
     icon: 'message',
   },
   {
-    path: '/tools/fridge-storage-times',
-    title: 'כמה זמן מחזיק במקרר',
-    description: 'טבלת זמני אחסון של 100 מזונות במקרר, במקפיא ובטמפרטורת החדר, עם מקור לכל שורה ממשרדי בטיחות מזון רשמיים.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'search',
-  },
-  {
-    path: '/tools/shoe-size-chart',
-    title: 'טבלת מידות נעליים',
-    description: 'המרת אורך כף רגל בס״מ למידות ישראל ואירופה, ארה״ב ובריטניה, לגברים, לנשים ולילדים, לפי טבלאות היצרן.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'calculator',
-  },
-  {
-    path: '/tools/death-notice-generator',
-    title: 'נוסח מודעת אבל',
-    description: 'נוסח מכובד למודעת אבל ולהודעת פטירה, מסורתי או חילוני, עם תאריך עברי, לעיתון, לוואטסאפ, לפייסבוק ולהדפסה.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'scroll',
-  },
-  {
-    path: '/tools/flight-time-from-israel',
-    title: 'כמה זמן טיסה מישראל',
-    description: 'זמן טיסה משוער מנתב״ג ל-70 יעדים, ישירה או עם עצירה, מרחק והפרש שעות, ומחשבון זמן טיסה לפי מרחק.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'calendarRange',
-  },
-  {
-    path: '/tools/time-difference-israel',
-    title: 'הפרש שעות מישראל',
-    description: 'מה השעה עכשיו ביעד: הפרש שעות בין ישראל ל-62 ערים עם שעון קיץ, טבלת חורף וקיץ ומתכנן פגישות.',
-    category: 'home',
-    reviewed: '2026-11-26',
-    icon: 'clock',
-  },
-  {
-    path: '/tools/hebrew-name-to-english',
-    title: 'איך כותבים שם באנגלית',
-    description: '380 שמות פרטיים ומשפחה עבריים עם האיות המקובל באנגלית, תעתיק לשמות אחרים וכתיב בסגנון דרכון.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'type',
-  },
-  {
-    path: '/tools/random-wheel-picker',
-    title: 'גלגל מזל להגרלת שמות',
-    description: 'מדביקים רשימת שמות, מסובבים ומקבלים זוכה אקראי: הסרת הזוכה, שיתוף בקישור, הפעלה מהמקלדת.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'calculator',
-  },
-  {
-    path: '/tools/idf-ranks-chart',
-    title: 'דרגות בצה״ל לפי הסדר',
-    description: 'טבלת דרגות צה״ל: חוגרים, נגדים וקצינים, עם ראשי תיבות, שם באנגלית ותיאור סימן הדרגה.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'search',
-  },
-  {
-    path: '/tools/cooking-times-chart',
-    title: 'טבלת זמני בישול וטיימר',
-    description: 'כמה זמן לבשל אורז, ביצים, פסטה, קטניות, ירקות, עוף ובשר: 70 מאכלים, טמפרטורות בטוחות לפי USDA וטיימר.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'hourglass',
-  },
-  {
-    path: '/tools/english-address-generator',
-    title: 'איך כותבים כתובת באנגלית',
-    description: 'כתובת ישראלית בעברית הופכת לכתובת באנגלית בסדר הנכון לטפסים ולמשלוחים לחו״ל, עם שם העיר מהרשימה הממשלתית.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'mail',
-  },
-  {
-    path: '/tools/gpa-calculator',
-    title: 'מחשבון ממוצע ציונים משוקלל',
-    description: 'ממוצע אקדמי משוקלל לפי נקודות זכות: מוסיפים קורסים, מסמנים עובר/נכשל ורואים איזה ציון צריך כדי להגיע ליעד.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'calculator',
-  },
-  {
     path: '/tools/color-code-converter',
     title: 'ממיר קודי צבע HEX, RGB, HSL',
     description: 'המרה בין HEX, RGB ו-HSL עם בוחר צבעים, בדיקת ניגודיות מול לבן ושחור לפי WCAG והעתקת CSS.',
     category: 'marketing',
     reviewed: '2026-10-23',
     icon: 'wrench',
-  },
-  {
-    path: '/tools/roman-numerals-converter',
-    title: 'ממיר מספרים רומיים',
-    description: 'מספר רגיל לרומי ורומי למספר, מ-1 עד 3999, עם בדיקת תקינות וטבלת מספרים רומיים.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'calculator',
-  },
-  {
-    path: '/tools/wedding-invitation-text',
-    title: 'נוסח הזמנה לחתונה ולבר מצווה',
-    description: 'מחולל נוסח הזמנה לחתונה ולבר מצווה בשישה סגנונות, עם תאריך עברי, להעתקה, לוואטסאפ ולהדפסה.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'mail',
-  },
-  {
-    path: '/tools/wedding-gift-amount',
-    title: 'כמה לשים במעטפה בחתונה',
-    description: 'מחשבון סכום למעטפה לפי קרבה, עלות מנה ומספר אורחים, עם הנחות גלויות וניתנות לשינוי.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'calculator',
-  },
-  {
-    path: '/tools/travel-packing-checklist',
-    title: 'רשימת אריזה לחו״ל',
-    description: 'רשימת אריזה לחו״ל לפי סוג נסיעה, מזג אוויר ומספר ימים, עם כמויות, סימון, הוספת פריטים והדפסה.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'file',
-  },
-  {
-    path: '/tools/paint-quantity-calculator',
-    title: 'כמה צבע צריך',
-    description: 'מחשבון כמות צבע לחדר: ליטרים ואריזות לפי מידות, פתחים, שכבות וכושר כיסוי לפי מפרט תמבור.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'calculator',
-  },
-  {
-    path: '/tools/ring-size-converter',
-    title: 'מידות טבעות: טבלת המרה',
-    description: 'המרת מידת טבעת לפי היקף אצבע או קוטר במ״מ למידות ISO, ארה״ב, בריטניה ואיטליה, עם טבלה והסבר מדידה.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'calculator',
-  },
-  {
-    path: '/tools/party-alcohol-calculator',
-    title: 'מחשבון אלכוהול לאירוע',
-    description: 'מחשבון כמה בירה, יין וחריף לקנות לאירוע לפי אורחים, שעות ותמהיל, עם הנחות גלויות.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'calculator',
-  },
-  {
-    path: '/tools/hebrew-acronyms',
-    title: 'ראשי תיבות: פירוש קיצורים',
-    description: 'מילון של 418 ראשי תיבות וקיצורים נפוצים בעברית עם פירוש וקטגוריה, וחיפוש שמבין גרשיים, מירכאות ואותיות שימוש.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'search',
-  },
-  {
-    path: '/tools/baking-converter',
-    title: 'המרת כוסות לגרמים',
-    description: 'המרת כוסות, כפות וכפיות לגרמים ל-18 מצרכים, כוס ישראלית ואמריקאית, ומעלות פרנהייט לצלזיוס לתנור.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'calculator',
-  },
-  {
-    path: '/tools/secret-code-maker',
-    title: 'כתב סתרים: מחולל קוד סודי',
-    description: 'כתב סתרים בעברית לילדים: אתב״ש, הזזה, קוד מספרים, מראה וסימני דיר החזירים, הצפנה, פענוח ודף עבודה להדפסה.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'lock',
-  },
-  {
-    path: '/tools/a4-size-converter',
-    title: 'גודל A4 בסנטימטר ובפיקסלים',
-    description: 'גודל A4 הוא 21 על 29.7 ס״מ, ו-2480 על 3508 פיקסלים ב-300 DPI. טבלת מידות נייר A0 עד A10 ו-B0 עד B10 לפי ISO 216, במילימטר ובפיקסלים.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'calculator',
-  },
-  {
-    path: '/tools/bed-mattress-size-chart',
-    title: 'מידות מיטה: וחצי, זוגית, יחיד וקינג',
-    description: 'מידות מיטה ומזרן בישראל בסנטימטרים: יחיד, מיטה וחצי, זוגית וקינג, מול המידות בארה״ב, באירופה ובבריטניה, וחישוב איזו מיטה נכנסת לחדר.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'calculator',
-  },
-  {
-    path: '/tools/fractions-calculator',
-    title: 'מחשבון שברים עם שלבים',
-    description: 'מחשבון שברים פשוטים ומספרים מעורבים: חיבור, חיסור, כפל, חילוק וצמצום, עם פתרון שלב אחר שלב בעברית, והתוצאה גם כמספר מעורב וכעשרוני.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'calculator',
-  },
-  {
-    path: '/tools/chinese-zodiac-finder',
-    title: 'מזל סיני לפי תאריך לידה',
-    description: 'מזל סיני לפי תאריך לידה: מקלידים תאריך ומקבלים את החיה, היסוד ויין או יאנג, כולל תאריכי ראש השנה הסיני מ-1924 עד 2043, ללא הרשמה.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'calendar',
-  },
-  {
-    path: '/tools/car-warning-lights-guide',
-    title: 'נורות אזהרה ברכב',
-    description: 'נורות אזהרה ברכב לפי צבע: אדום לעצירה, כתום לבדיקה בקרוב, ירוק וכחול למידע. מה כל סמל אומר ומה עושים, עם חיפוש וסינון, בלי הרשמה.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'search',
-  },
-  {
-    path: '/tools/dog-name-generator',
-    title: 'שמות לכלבים',
-    description: 'שמות לכלבים ולכלבות בעברית ובאנגלית: סינון לפי זכר או נקבה, כלב קטן או גדול וסגנון, הגרלת שם בלחיצה ורשימת מועדפים שנשמרת אצלכם.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'search',
-  },
-  {
-    path: '/tools/hebrew-rhyme-finder',
-    title: 'חרוזים למילה',
-    description: 'מילון חרוזים בעברית: כותבים מילה ומקבלים חרוזים מלאים, טובים וקרובים, עם סינון לפי אורך המילה והעתקה בלחיצה. לשירים, לברכות ולשורות מחורזות. חינם.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'type',
-  },
-  {
-    path: '/tools/online-metronome',
-    title: 'מטרונום אונליין',
-    description: 'מטרונום אונליין חינמי: קצב מ-30 עד 300 פעימות בדקה, הקשת קצב, משקלים מ-2/4 עד 7/8, הדגשת פעמה ראשונה ופעמה חזותית. עובד בדפדפן, בלי הורדה.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'clock',
-  },
-  {
-    path: '/tools/sleep-cycle-calculator',
-    title: 'מחשבון מחזורי שינה',
-    description: 'מחשבון מחזורי שינה: מכניסים שעת קימה ומקבלים שעות שינה לפי מחזורים של 90 דקות ועוד זמן הירדמות, או להפך. אפשר לשנות אורך מחזור. הערכה כללית, לא רפואית.',
-    category: 'health',
-    reviewed: '2026-10-23',
-    icon: 'hourglass',
-  },
-  {
-    path: '/tools/wedding-blessing-generator',
-    title: 'ברכה לחתונה',
-    description: 'ברכה לחתונה לפי קרבה וסגנון: מרגשת, מצחיקה, קצרה או דתית, עם שמות הזוג. שלוש ברכות מוכנות וברכה של כ-20 מילים לכרטיס, להעתקה או לוואטסאפ. חינם.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'message',
-  },
-  {
-    path: '/tools/bar-mitzvah-blessing-generator',
-    title: 'ברכה לבר מצווה ולבת מצווה',
-    description: 'ברכה לבר מצווה ולבת מצווה: מהחברים, מהמשפחה או מעמיתים של ההורים. בוחרים סגנון מרגש, מצחיק, קצר או דתי ומקבלים שלוש ברכות וברכה לכרטיס. חינם.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'message',
-  },
-  {
-    path: '/tools/birthday-blessing-generator',
-    title: 'ברכה ליום הולדת',
-    description: 'ברכה ליום הולדת לחבר, לבן משפחה או לעמית לעבודה, לפי גיל וסגנון: מרגשת, מצחיקה, קצרה או דתית. שלוש ברכות מוכנות, להעתקה או לוואטסאפ. חינם.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'message',
-  },
-  {
-    path: '/tools/electricity-cost-calculator',
-    title: 'מחשבון צריכת חשמל',
-    description: 'מחשבון צריכת חשמל לפי מכשיר: הספק בוואט, שעות ביום ומחיר קוט״ש לפי תעריף משק הבית העדכני. מחשב עלות חודשית ודו־חודשית ומראה מה הכי יקר.',
-    category: 'home',
-    reviewed: '2026-10-23',
-    icon: 'calculator',
-  },
-  {
-    path: '/tools/pregnancy-due-date-calculator',
-    title: 'מחשבון הריון: תאריך לידה משוער ושבוע הריון',
-    description: 'מכניסים את תאריך הווסת האחרונה או ההתעברות ומקבלים תאריך לידה משוער, שבוע הריון נוכחי, שליש ולוח בדיקות מקובל. הערכה כללית, לא תחליף לרופא.',
-    category: 'health',
-    icon: 'calendar',
-    reviewed: '2026-10-24',
-  },
-  {
-    path: '/tools/bmi-calculator',
-    title: 'מחשבון BMI',
-    description: 'מכניסים גובה ומשקל ומקבלים מדד מסת גוף, הסיווג לפי ארגון הבריאות העולמי וטווח המשקל התקין לגובה. כולל מגבלות המדד. הערכה כללית, לא רפואית.',
-    category: 'health',
-    icon: 'calculator',
-    reviewed: '2026-10-24',
   },
   {
     path: '/tools/severance-pay-calculator',
@@ -1163,22 +727,6 @@ export const tools: ToolEntry[] = [
     description: 'כמה מגיע על שעות נוספות: 125% לשעתיים הראשונות, 150% אחרי כן, עבודה בשבת ושכר שעתי משכר חודשי לפי 182 שעות.',
     category: 'work',
     icon: 'clock',
-    reviewed: '2026-10-24',
-  },
-  {
-    path: '/tools/international-dialing-codes',
-    title: 'קידומות בינלאומיות לפי מדינה',
-    description: 'קידומת לכל מדינה עם חיפוש, איך מחייגים לחו״ל מישראל (00, 012, 013, 014, 018) ואיך מחייגים לישראל (+972), וקידומות האזור והנייד בישראל.',
-    category: 'home',
-    icon: 'search',
-    reviewed: '2026-10-24',
-  },
-  {
-    path: '/tools/police-ranks-chart',
-    title: 'דרגות במשטרת ישראל לפי הסדר',
-    description: 'טבלת דרגות המשטרה משוטר עד רב־ניצב, עם ראשי תיבות, שם באנגלית, תפקיד אופייני והדרגה המקבילה בצה״ל, וגם דרגות שב״ס וכבאות.',
-    category: 'home',
-    icon: 'search',
     reviewed: '2026-10-24',
   },
   {
@@ -1214,50 +762,10 @@ export const tools: ToolEntry[] = [
     reviewed: '2026-10-24',
   },
   {
-    path: '/tools/vehicle-lookup',
-    title: 'בדיקת רכב לפי מספר רישוי',
-    description: 'מקלידים מספר רישוי ורואים יצרן, דגם, שנה, תוקף טסט, קילומטראז׳, ליסינג או השכרה, ריקולים פתוחים ואגרת רישוי, ממאגרי משרד התחבורה, בלי שם בעלים.',
-    category: 'home',
-    icon: 'search',
-    reviewed: '2026-11-04',
-  },
-  {
-    path: '/tools/disabled-parking-tag-check',
-    title: 'בדיקת תו נכה לפי מספר רכב',
-    description: 'מקלידים מספר רכב ובודקים אם הוא רשום במאגר תגי החניה לנכה של משרד התחבורה, עם תאריך הפקת התג ופרטי הרכב.',
-    category: 'home',
-    icon: 'search',
-    reviewed: '2026-10-28',
-  },
-  {
-    path: '/tools/contractor-registry-check',
-    title: 'בדיקת קבלן רשום בפנקס הקבלנים',
-    description: 'מחפשים קבלן לפי שם, מספר קבלן או ח.פ. ורואים אם הוא רשום בפנקס הקבלנים, באילו ענפים, באיזה סיווג ועד איזה היקף כספי.',
-    category: 'home',
-    icon: 'search',
-    reviewed: '2026-11-26',
-  },
-  {
-    path: '/tools/broker-license-check',
-    title: 'בדיקת רישיון תיווך ומתווך מורשה',
-    description: 'מחפשים מתווך לפי שם או מספר רישיון ורואים אם הוא מופיע ברשימת המתווכים המורשים של משרד המשפטים.',
-    category: 'home',
-    icon: 'search',
-    reviewed: '2026-11-26',
-  },
-  {
     path: '/tools/currency',
     title: 'המרת מטבע לשקלים',
     description: 'כמה זה בשקלים היום: 24 מטבעות מול השקל, מתעדכנים פעם ביום: דולר, יורו, זלוטי, וון, באט, גריבנה, דירהם ועוד.',
     category: 'money',
-    icon: 'calculator',
-    reviewed: '2026-10-28',
-  },
-  {
-    path: '/tools/unit-converter',
-    title: 'ממיר יחידות',
-    description: 'דונם למ״ר, הקטר ואקר לדונם, אינץ׳ ורגל לס״מ ומטרים, גלון לליטר, אונקיה ופאונד לגרם וקילו, לפי ההגדרות הרשמיות.',
-    category: 'home',
     icon: 'calculator',
     reviewed: '2026-10-28',
   },
@@ -1268,62 +776,6 @@ export const tools: ToolEntry[] = [
     category: 'money',
     icon: 'landmark',
     reviewed: '2026-10-24',
-  },
-  {
-    path: '/tools/clothing-size-chart',
-    title: 'טבלת מידות בגדים',
-    description: 'המרת מידות בגדים לנשים, לגברים ולילדים בין אירופה, איטליה, צרפת, בריטניה, ארה״ב ו-XS עד XXL, לפי מידות גוף בס״מ, כולל חזיות וג׳ינס.',
-    category: 'home',
-    icon: 'calculator',
-    reviewed: '2026-10-24',
-  },
-  {
-    path: '/tools/hebrew-words-in-english',
-    title: 'שמות ערים בישראל באנגלית',
-    description: '131 ערים ויישובים עם האיות הרשמי ברשם רשות האוכלוסין וההגירה והאיות המקובל באנגלית, וחיפוש בעברית ובאנגלית.',
-    category: 'home',
-    icon: 'search',
-    reviewed: '2026-10-24',
-  },
-  {
-    path: '/tools/calorie-calculator',
-    title: 'מחשבון קלוריות יומי',
-    description: 'גיל, מין, גובה, משקל ופעילות: כמה קלוריות צריך ביום לשמירה, לירידה או לעלייה במשקל, כולל BMR לפי נוסחת Mifflin-St Jeor.',
-    category: 'health',
-    icon: 'calculator',
-    reviewed: '2026-10-30',
-  },
-  {
-    path: '/tools/protein-calculator',
-    title: 'מחשבון חלבון יומי',
-    description: 'כמה גרם חלבון צריך ביום לפי משקל ומטרה, ואיך לחלק את הכמות על פני הארוחות.',
-    category: 'health',
-    icon: 'calculator',
-    reviewed: '2026-10-30',
-  },
-  {
-    path: '/tools/water-intake-calculator',
-    title: 'כמה מים לשתות ביום',
-    description: 'כמות שתייה יומית משוערת לפי משקל, מין ודקות פעילות, בליטרים ובכוסות.',
-    category: 'health',
-    icon: 'calculator',
-    reviewed: '2026-10-30',
-  },
-  {
-    path: '/tools/heart-rate-zones-calculator',
-    title: 'מחשבון דופק מטרה',
-    description: 'דופק מרבי לפי גיל ואזורי דופק לאימון: הליכה, שריפת שומן, סיבולת ומאמץ גבוה.',
-    category: 'health',
-    icon: 'calculator',
-    reviewed: '2026-10-30',
-  },
-  {
-    path: '/tools/body-fat-calculator',
-    title: 'מחשבון אחוזי שומן לפי היקפים',
-    description: 'הערכת אחוז שומן בגוף לפי גובה והיקפי צוואר, מותניים וירכיים, בשיטת הצי האמריקאי.',
-    category: 'health',
-    icon: 'calculator',
-    reviewed: '2026-10-30',
   },
   {
     path: '/tools/micro-business-calculator',
@@ -1477,121 +929,26 @@ export const tools: ToolEntry[] = [
     icon: 'image',
     reviewed: '2026-10-30',
   },
-  {
-    path: '/tools/psychometric-weighted-score',
-    title: 'מחשבון ציון משוקלל לאוניברסיטאות',
-    description: 'ציון משוקלל מפסיכומטרי וממוצע בגרות, עם משקל לבחירתכם, חישוב ממוצע עם בונוסים ואיזה פסיכומטרי צריך ליעד.',
-    category: 'home',
-    icon: 'calculator',
-    reviewed: '2026-10-30',
-  },
-  {
-    path: '/tools/family-event-games',
-    title: 'משחקים לשבת חתן ולאירועים משפחתיים',
-    description: 'מחולל משחקים לשבת חתן, שבת כלה, שבע ברכות, בר מצווה ויום הולדת: מכניסים שמות ומקבלים שאלות וסבבים להדפסה. אפשר לבחור משחקים בלי כתיבה לשבת.',
-    category: 'home',
-    icon: 'file',
-    reviewed: '2026-10-31',
-  },
-  {
-    path: '/tools/family-quiz',
-    title: 'חידון משפחתי להדפסה',
-    description: 'חידון משפחתי להדפסה עם תשובות: בוחרים נושאים ואורך, ומקבלים טריוויה בידע כללי, ישראל, מדע, בעלי חיים ויהדות, עם דף תשובות נפרד.',
-    category: 'home',
-    icon: 'file',
-    reviewed: '2026-10-31',
-  },
-  {
-    path: '/tools/hosting-food-calculator',
-    title: 'מחשבון כמויות אוכל לאירוח',
-    description: 'כמה בשר, תוספות, סלטים ושתייה צריך לאירוח לפי מספר האורחים, עם רשימת קניות לוואטסאפ.',
-    category: 'home',
-    icon: 'calculator',
-    reviewed: '2026-10-31',
-  },
-  ...idfRanks.map(({ id, name, abbreviation, english }) => ({
-    path: idfRankPath(id),
-    title: `דרגת ${name} (${abbreviation}) בצה״ל`,
-    description: `${name} בצה״ל: ראשי תיבות, סימן הדרגה, השם באנגלית (${english}), הדרגה שמעל ושמתחת והמקבילה במשטרה.`,
-    category: 'home' as const,
-    icon: 'search' as const,
-    reviewed: '2026-11-04',
-  })),
-  ...nutrients.map(({ slug, name }) => ({
-    path: nutrientPath(slug),
-    title: `טבלת ${name} במזון`,
-    description: `כמה ${name} יש במזון: טבלה עם חיפוש לפי מאגר התזונה הלאומי של משרד הבריאות, בכמות ל-100 גרם.`,
-    category: 'health' as const,
-    icon: 'search' as const,
-    reviewed: '2026-10-30',
-  })),
 ]
 
 const CLOSEST_TOOLS: Record<string, string[]> = {
   '/tools/inventory-count-sheet': ['/tools/barcode-generator', '/tools/product-pricing-calculator', '/tools/profit-margin-calculator'],
   '/tools/price-labels': ['/tools/barcode-generator', '/tools/unit-price-calculator', '/tools/product-pricing-calculator'],
-  '/tools/bmi-calculator': ['/tools/calorie-calculator', '/tools/body-fat-calculator', '/tools/protein-calculator'],
-  '/tools/calorie-calculator': ['/tools/nutrients/calories', '/tools/protein-calculator', '/tools/bmi-calculator'],
-  '/tools/protein-calculator': ['/tools/nutrients/protein', '/tools/calorie-calculator', '/tools/water-intake-calculator'],
-  '/tools/water-intake-calculator': ['/tools/calorie-calculator', '/tools/protein-calculator', '/tools/heart-rate-zones-calculator'],
-  '/tools/heart-rate-zones-calculator': ['/tools/calorie-calculator', '/tools/body-fat-calculator', '/tools/water-intake-calculator'],
-  '/tools/body-fat-calculator': ['/tools/bmi-calculator', '/tools/calorie-calculator', '/tools/protein-calculator'],
-  '/tools/days-between-dates': ['/tools/work-days-calculator', '/tools/hebrew-date-converter', '/tools/hebrew-calendar-2027'],
+  '/tools/days-between-dates': ['/tools/work-days-calculator', '/tools/hebrew-date-converter'],
   '/tools/work-days-calculator': ['/tools/days-between-dates', '/tools/vacation-days-calculator', '/tools/monthly-timesheet'],
-  '/tools/hebrew-date-converter': ['/tools/hebrew-calendar-2027', '/tools/days-between-dates', '/tools/gematria-calculator'],
-  '/tools/idf-ranks-chart': ['/tools/police-ranks-chart', '/tools/hebrew-acronyms'],
-  '/tools/police-ranks-chart': ['/tools/idf-ranks-chart', '/tools/hebrew-acronyms'],
-  '/tools/international-dialing-codes': ['/tools/israeli-phone-format', '/tools/time-difference-israel', '/tools/whatsapp-link-generator'],
-  '/tools/israeli-phone-format': ['/tools/international-dialing-codes', '/tools/whatsapp-link-generator', '/tools/english-address-generator'],
-  '/tools/time-difference-israel': ['/tools/international-dialing-codes', '/tools/flight-time-from-israel'],
-  '/tools/flight-time-from-israel': ['/tools/time-difference-israel', '/tools/travel-packing-checklist'],
-  '/tools/hebrew-name-to-english': ['/tools/english-address-generator', '/tools/hebrew-words-in-english', '/tools/keyboard-language-fix'],
-  '/tools/english-address-generator': ['/tools/hebrew-name-to-english', '/tools/israeli-phone-format'],
-  '/tools/hebrew-rhyme-finder': ['/tools/gematria-calculator', '/tools/wedding-blessing-generator', '/tools/birthday-blessing-generator'],
-  '/tools/gematria-calculator': ['/tools/hebrew-rhyme-finder', '/tools/hebrew-date-converter', '/tools/secret-code-maker'],
-  '/tools/fractions-calculator': ['/tools/percentage-calculator', '/tools/unit-converter'],
-  '/tools/percentage-calculator': ['/tools/fractions-calculator', '/tools/vat-calculator', '/tools/profit-margin-calculator'],
+  '/tools/hebrew-date-converter': ['/tools/days-between-dates'],
+  '/tools/israeli-phone-format': ['/tools/whatsapp-link-generator'],
+  '/tools/percentage-calculator': ['/tools/vat-calculator', '/tools/profit-margin-calculator'],
   '/tools/vat-calculator': ['/tools/percentage-calculator', '/tools/amount-in-words', '/tools/price-quote-generator'],
   '/tools/amount-in-words': ['/tools/vat-calculator', '/tools/price-quote-generator'],
-  '/tools/random-wheel-picker': ['/tools/bingo-card-generator', '/tools/word-search-maker'],
   '/tools/id-number-check': ['/tools/iban-calculator', '/tools/company-lookup'],
-  '/tools/contractor-registry-check': ['/tools/company-lookup', '/tools/price-quote-generator', '/tools/area-volume-calculator'],
-  '/tools/broker-license-check': ['/tools/purchase-tax-calculator', '/tools/contractor-registry-check', '/tools/company-lookup'],
-  '/tools/ac-size-calculator': ['/tools/electricity-cost-calculator', '/tools/area-volume-calculator', '/tools/paint-quantity-calculator'],
-  '/tools/electricity-cost-calculator': ['/tools/ac-size-calculator'],
-  '/tools/area-volume-calculator': ['/tools/paint-quantity-calculator', '/tools/ac-size-calculator'],
-}
-
-const FUN_TOOLS = [
-  '/tools/family-event-games',
-  '/tools/family-quiz',
-  '/tools/random-wheel-picker',
-  '/tools/word-search-maker',
-  '/tools/printable-sudoku',
-  '/tools/multiplication-table',
-  '/tools/math-worksheet-generator',
-  '/tools/photo-to-sketch',
-  '/tools/gematria-calculator',
-  '/tools/bingo-card-generator',
-  '/tools/secret-code-maker',
-  '/tools/chinese-zodiac-finder',
-  '/tools/hebrew-rhyme-finder',
-  '/tools/fancy-text-generator',
-  '/tools/dog-name-generator',
-]
-
-export const isFunTool = (path: string) => FUN_TOOLS.includes(path)
-
-const funToolsAfter = (path: string) => {
-  const index = FUN_TOOLS.indexOf(path)
-  return [...FUN_TOOLS.slice(index + 1), ...FUN_TOOLS.slice(0, index)]
 }
 
 export const otherTools = (path: string) => {
   const current = tools.find((tool) => tool.path === path)
   const rest = tools.filter((tool) => tool.path !== path)
   if (!current) return rest
-  const closest = (isFunTool(path) ? funToolsAfter(path) : (CLOSEST_TOOLS[path] ?? [])).flatMap((closePath) =>
+  const closest = (CLOSEST_TOOLS[path] ?? []).flatMap((closePath) =>
     rest.filter((tool) => tool.path === closePath),
   )
   const others = rest.filter((tool) => !closest.includes(tool))
@@ -1604,11 +961,8 @@ export const otherTools = (path: string) => {
 
 const REVIEWED_WITHOUT_TOOL_ENTRY: Record<string, string> = {
   '/tools/app-development-cost-calculator': '2026-10-25',
-  '/tools/convert/': '2026-10-28',
   '/tools/currency/': '2026-10-28',
-  '/tools/holidays/': '2026-11-04',
   '/tools/landing-page-cost-calculator': '2026-10-25',
-  '/tools/time-in/': '2026-11-26',
   '/tools/website-cost-calculator': '2026-10-25',
 }
 
@@ -1618,7 +972,7 @@ const reviewedWithoutToolEntry = (path: string) =>
 export const toolReviewed = (path: string) =>
   tools.find((tool) => tool.path === path)?.reviewed ?? reviewedWithoutToolEntry(path) ?? TOOLS_REVIEWED
 
-export type ToolStamp = 'sources' | 'updated' | 'live' | 'none'
+export type ToolStamp = 'sources' | 'updated' | 'live'
 
 const TOOLS_WITHOUT_SOURCES = [
   '/tools/app-development-cost-calculator',
@@ -1630,31 +984,25 @@ const TOOLS_WITHOUT_SOURCES = [
   '/tools/business/cash-runway',
   '/tools/creative-brief-template',
   '/tools/face-blur',
+  '/tools/fancy-text-generator',
   '/tools/hebrew-date-converter',
-  '/tools/hosting-food-calculator',
   '/tools/image-upscaler',
   '/tools/landing-page-cost-calculator',
   '/tools/percentage-calculator',
-  '/tools/unit-converter',
+  '/tools/photo-to-sketch',
   '/tools/website-cost-calculator',
   '/tools/website-spec-template',
 ]
 
-const TOOL_GROUPS_WITHOUT_SOURCES = ['/tools/convert/', '/tools/time-in/']
-
 const LIVE_RATE_TOOLS = '/tools/currency'
 
 export const toolStamp = (path: string): ToolStamp => {
-  if (isFunTool(path)) return 'none'
   if (path === LIVE_RATE_TOOLS || path.startsWith(`${LIVE_RATE_TOOLS}/`)) return 'live'
-  const withoutSources =
-    TOOLS_WITHOUT_SOURCES.includes(path) || TOOL_GROUPS_WITHOUT_SOURCES.some((group) => path.startsWith(group))
-  return withoutSources ? 'updated' : 'sources'
+  return TOOLS_WITHOUT_SOURCES.includes(path) ? 'updated' : 'sources'
 }
 
 const NO_LAWYER_DOCUMENT_NOTICE = 'הנוסח מבוסס על לשון החוק והמקורות שבעמוד, ולא נבדק בידי עורך דין.'
 const NO_LAWYER_INFO_NOTICE = 'המידע בעמוד מבוסס על לשון החוק והמקורות שבעמוד, ולא נבדק בידי עורך דין.'
-const NO_DOCTOR_NOTICE = 'המידע בעמוד לא נבדק בידי רופא או דיאטן.'
 
 const LEGAL_TOOLS_THAT_ARE_NOT_DOCUMENTS = ['/tools/end-of-employment-rights', '/tools/final-settlement-calculator']
 
@@ -1666,8 +1014,6 @@ const LEGAL_TOOLS = [
 ]
 
 export const toolReviewNotice = (path: string) => {
-  const category = tools.find((tool) => tool.path === path)?.category
-  if (category === 'health') return NO_DOCTOR_NOTICE
   if (!LEGAL_TOOLS.includes(path)) return null
   return LEGAL_TOOLS_THAT_ARE_NOT_DOCUMENTS.includes(path) ? NO_LAWYER_INFO_NOTICE : NO_LAWYER_DOCUMENT_NOTICE
 }

@@ -16,12 +16,11 @@ import styles from './Footer.module.css'
 
 const POPULAR_TOOLS = [
   { href: '/tools', label: 'כל הכלים החינמיים' },
-  { href: '/tools/vehicle-lookup', label: 'בדיקת רכב לפי מספר' },
   { href: '/tools/id-number-check', label: 'בדיקת תעודת זהות' },
-  { href: '/tools/idf-ranks-chart', label: 'דרגות בצה״ל' },
   { href: '/tools/israeli-phone-format', label: 'קידומת ישראל' },
-  { href: '/tools/hebrew-name-to-english', label: 'שם באנגלית' },
-  { href: '/tools/hebrew-rhyme-finder', label: 'חרוזים למילה' },
+  { href: '/tools/price-quote-generator', label: 'מחולל הצעת מחיר' },
+  { href: '/tools/website-speed-test', label: 'בדיקת מהירות אתר' },
+  { href: '/tools/ai-readiness-checker', label: 'בדיקת נראות ב-AI' },
 ]
 
 export default function Footer({

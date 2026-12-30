@@ -100,8 +100,7 @@ export default function GoogleReviewLinkGeneratorPage() {
 
       <h2>עוד כלים לעסק</h2>
       <p>
-        אם רוצים קוד QR בעיצוב אחר, עם צבעים ולוגו, אפשר להשתמש ב<Link href="/tools/qr-code-generator">מחולל קוד ה-QR</Link>{' '}
-        ולבחור בו את הסוג ״ביקורת בגוגל״. ללינק ישיר לשיחה בוואטסאפ יש את{' '}
+        ללינק ישיר לשיחה בוואטסאפ יש את{' '}
         <Link href="/tools/whatsapp-link-generator">מחולל קישור הוואטסאפ</Link>.
       </p>
 

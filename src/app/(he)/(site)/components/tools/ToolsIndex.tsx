@@ -48,7 +48,7 @@ export default function ToolsIndex({ categories, tools }: { categories: ToolCate
             id={searchId}
             type="search"
             className={styles.search}
-            placeholder="מה צריך? מע״מ, QR, הצעת מחיר, נגישות..."
+            placeholder="מה צריך? מע״מ, הצעת מחיר, וואטסאפ..."
             value={query}
             onChange={(event) => setQuery(event.target.value)}
           />

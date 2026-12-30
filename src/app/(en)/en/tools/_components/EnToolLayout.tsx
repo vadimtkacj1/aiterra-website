@@ -12,7 +12,7 @@ import JsonLd from '@/components/seo/JsonLd'
 import { pageMetadata } from '@/lib/metadata'
 import { ORG_ID, breadcrumbList, faqPage, webPage } from '@/lib/schema'
 import { SITE_URL } from '@/lib/seo'
-import { isFunTool, tools } from '@/lib/tools'
+import { tools } from '@/lib/tools'
 import {
   EN_TOOLS_HUB_PATH,
   EN_TOOLS_HUB_TITLE,
@@ -44,9 +44,6 @@ type EnToolLayoutProps = {
 const RELATED_TOOLS_SHOWN = 6
 
 const PINNED_RELATED_TOOLS: Record<string, string[]> = {
-  'gematria-calculator': ['hebrew-date-converter'],
-  'hebrew-name-to-english': ['hebrew-date-converter'],
-  'time-difference-israel': ['hebrew-date-converter', 'israeli-phone-format'],
   'id-number-check': ['israeli-phone-format'],
   'company-lookup': ['israeli-phone-format'],
 }
@@ -214,7 +211,6 @@ export default function EnToolLayout({
   const reviewed = enToolReviewed(slug)
   const faqJsonLd = faqPage({ path, locale: 'en', entries: faq.map(({ question, answer }) => ({ question, answer })) })
   const related = relatedEnTools(slug)
-  const showsStamp = !isFunTool(`/tools/${slug}`)
 
   return (
     <>
@@ -251,7 +247,7 @@ export default function EnToolLayout({
           title={title}
           lede={lede}
           chips={chips}
-          reviewed={showsStamp ? reviewed : undefined}
+          reviewed={reviewed}
           reviewedLabel={enToolHasSources(slug) ? undefined : 'Updated'}
         />
         <EnToolCrumbs

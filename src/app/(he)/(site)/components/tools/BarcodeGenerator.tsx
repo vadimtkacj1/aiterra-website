@@ -1,7 +1,6 @@
 'use client'
 
 import { useEffect, useId, useMemo, useState, type CSSProperties, type ReactNode } from 'react'
-import Link from 'next/link'
 import { ClipboardCopy, Download, Printer } from 'lucide-react'
 import {
   A4,
@@ -587,11 +586,7 @@ export default function BarcodeGenerator() {
               ))}
             </div>
             <p className={ui.hint}>
-              לקישור, לתפריט או לוואטסאפ מתאים קוד QR ולא ברקוד:{' '}
-              <Link href="/tools/qr-code-generator" className={styles.inlineLink}>
-                מחולל קוד QR
-              </Link>
-              .
+              לקישור, לתפריט או לוואטסאפ מתאים קוד QR ולא ברקוד.
             </p>
           </fieldset>
 
