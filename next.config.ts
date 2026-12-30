@@ -170,6 +170,7 @@ const nextConfig: NextConfig = {
         destination: '/tools',
         permanent: true,
       })),
+      { source: '/cars/:path*', destination: '/blog/leasing-vs-private-car-mileage', permanent: true },
       { source: '/packages', destination: '/services', permanent: true },
       { source: '/insights', destination: '/blog', permanent: true },
       { source: '/insights/:path*', destination: '/blog', permanent: true },
